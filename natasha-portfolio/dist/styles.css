@@ -56,7 +56,7 @@ main a { pointer-events: auto; }
 .portfolio {
   position: relative;
   display: grid;
-  grid-template-rows: 1fr auto;
+  grid-template-rows: 1fr;
   min-height: 100svh;
   padding: clamp(1.6rem, 4vw, 4.2rem) var(--inset);
 }
@@ -117,18 +117,7 @@ h2 {
   font-size: clamp(1.05rem, 2vw, 1.3rem);
 }
 
-a.credit:hover,
-.section-link:hover { color: var(--accent); }
-
-.section-link {
-  color: var(--paper);
-  font-size: .875rem;
-  text-underline-offset: .3em;
-}
-
-.site-footer {
-  width: min(100%, 32rem);
-}
+a.credit:hover { color: var(--accent); }
 
 .credit {
   position: absolute;
@@ -163,7 +152,6 @@ a.credit:hover,
 
   .artwork--sunflowers { --art-x: 50%; --art-y: 24%; }
   .intro { padding-block: 33svh 1.5rem; }
-  .site-footer { width: fit-content; }
   .credit { max-width: 52%; }
 }
 
